@@ -1,0 +1,65 @@
+name: Δημοσίευση F-Droid
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Εξαγωγή περιεχομένων
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/unzipped
+          mkdir -p /tmp/unzipped
+          unzip -o vas-fdroid-publish.zip -d /tmp/unzipped
+          rm -rf /tmp/unzipped/__MACOSX
+          src=/tmp/unzipped
+          shopt -s dotglob nullglob
+          entries=("$src"/*)
+          if [ "${#entries[@]}" -eq 1 ] && [ -d "${entries[0]}" ]; then
+            case "$(basename "${entries[0]}")" in
+              vas-fdroid*) src="${entries[0]}" ;;
+            esac
+          fi
+          cp -a "$src"/. .
+          rm -f vas-fdroid-publish.zip
+          find . -path ./.git -prune -o -type f -print | sort
+      - name: Καταχώριση στη ρίζα
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Καμία αλλαγή"
+          else
+            git commit -m "Δημοσίευση περιεχομένων αποθετηρίου F-Droid VAs"
+            git push
+          fi
+      - name: Release v1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mapfile -t apks < <(find . -path ./.git -prune -o -type f -iname "*.apk" -print | sort)
+          echo "Αριθμός APK: ${#apks[@]}"
+          if gh release view v1 >/dev/null 2>&1; then
+            if [ "${#apks[@]}" -gt 0 ]; then
+              gh release upload v1 "${apks[@]}" --clobber
+            fi
+          else
+            if [ "${#apks[@]}" -gt 0 ]; then
+              gh release create v1 "${apks[@]}" --target main --title "VAs F-Droid v1" --notes "Πρώτη δημοσίευση του αποθετηρίου F-Droid VAs."
+            else
+              gh release create v1 --target main --title "VAs F-Droid v1" --notes "Πρώτη δημοσίευση του αποθετηρίου F-Droid VAs."
+            fi
+          fi
+      - name: Ενεργοποίηση Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages" -f "source[branch]=main" -f "source[path]=/" || gh api -X PUT "repos/${{ github.repository }}/pages" -f "source[branch]=main" -f "source[path]=/" || true
+          gh api "repos/${{ github.repository }}/pages" || true
