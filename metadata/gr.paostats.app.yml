@@ -1,0 +1,23 @@
+Categories:
+  - Sports
+License: MIT
+AuthorName: VAs
+WebSite: https://0ur910s-wq.github.io/vas-fdroid/
+SourceCode: https://github.com/0ur910s-wq/vas-fdroid
+IssueTracker: https://github.com/0ur910s-wq/vas-fdroid/issues
+
+Name: PAO Stats
+Summary: Panathinaikos EuroLeague basketball stats, auto-updated
+Description: |-
+  Panathinaikos EuroLeague player table with sortable categories, category
+  leaders, player cards, next match time/channel and round highlights.
+
+  Keywords: Panathinaikos, EuroLeague, basketball, stats, players, PIR, VAs.
+
+  Unofficial fan app, not affiliated with Panathinaikos BC or EuroLeague.
+
+
+RepoType: git
+Repo: https://github.com/0ur910s-wq/vas-fdroid
+
+AutoName: PAO Stats

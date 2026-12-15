@@ -1,0 +1,25 @@
+Categories:
+  - Sports
+License: MIT
+AuthorName: VAs
+WebSite: https://0ur910s-wq.github.io/vas-fdroid/
+SourceCode: https://github.com/0ur910s-wq/vas-fdroid
+IssueTracker: https://github.com/0ur910s-wq/vas-fdroid/issues
+
+Name: HoopForm Last 5
+Summary: NBA/EuroLeague player form, last 5/10/15 game averages
+Description: |-
+  Upcoming NBA and EuroLeague games, player form for points, rebounds,
+  assists and threes using last 5/10/15 game averages, home/away splits
+  and player cards.
+
+  Keywords: basketball, EuroLeague, NBA, player form, last 5, stats, VAs.
+
+  Unofficial app, not affiliated with the NBA or EuroLeague. Statistics
+  aid, no guarantee.
+
+
+RepoType: git
+Repo: https://github.com/0ur910s-wq/vas-fdroid
+
+AutoName: HoopForm

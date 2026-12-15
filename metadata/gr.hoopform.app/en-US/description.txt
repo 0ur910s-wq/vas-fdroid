@@ -1,0 +1,5 @@
+Upcoming NBA and EuroLeague games, player form for points, rebounds, assists and threes using last 5/10/15 game averages, home/away splits and player cards.
+
+Keywords: basketball, EuroLeague, NBA, player form, last 5, stats, VAs.
+
+Unofficial app, not affiliated with the NBA or EuroLeague. Statistics aid, no guarantee.

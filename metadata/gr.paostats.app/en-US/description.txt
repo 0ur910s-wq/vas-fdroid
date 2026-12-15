@@ -1,0 +1,5 @@
+Panathinaikos EuroLeague player table with sortable categories, category leaders, player cards, next match time/channel and round highlights.
+
+Keywords: Panathinaikos, EuroLeague, basketball, stats, players, PIR, VAs.
+
+Unofficial fan app, not affiliated with Panathinaikos BC or EuroLeague.
