@@ -1,0 +1,7 @@
+A home screen (launcher) for Android TV / Google TV made for Greece: Greek menu, news and sports news, weather, upcoming TV broadcasts, live scores, a movies/series library from your installed streaming apps only (movies/series filters and app-icon provider filter), and a small radio player with Greek stations, favourites, categories, search and now-playing song title.
+
+Gentle dark appearance with themes, large readable clock, discreet clock/VPN overlay over other apps and goal/period/final alerts (optional, needs display-over-other-apps permission). Remote-control navigation.
+
+Keywords: Android TV, launcher, home screen, Greek, television, radio, news, weather, live scores, library, VAs.
+
+Unofficial app. Not affiliated with any TV, radio or streaming service; names and logos belong to their owners. Based on the tvOS-Launcher idea (techgenius1), Apache License 2.0.
