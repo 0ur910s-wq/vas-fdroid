@@ -1,0 +1,28 @@
+Categories:
+  - Multimedia
+License: Apache-2.0
+AuthorName: VAs
+WebSite: https://0ur910s-wq.github.io/vas-fdroid/
+SourceCode: https://github.com/0ur910s-wq/greek-tv-launcher
+IssueTracker: https://github.com/0ur910s-wq/greek-tv-launcher/issues
+
+Name: Greek TV Launcher
+Summary: 'Greek home screen for Android TV: news, weather, radio, library, live scores'
+Description: |-
+  A home screen (launcher) for Android TV / Google TV made for Greece:
+  Greek menu, news and sports news, weather, upcoming TV broadcasts,
+  live scores, a movies/series library from installed streaming apps
+  only, and a small radio player with Greek stations, favourites,
+  categories, search and now-playing song title.
+
+  Keywords: Android TV, launcher, home screen, Greek, television,
+  radio, news, weather, live scores, library, VAs.
+
+  Unofficial app. Not affiliated with any TV, radio or streaming
+  service; names and logos belong to their owners. Based on the
+  tvOS-Launcher idea (techgenius1), Apache License 2.0.
+
+RepoType: git
+Repo: https://github.com/0ur910s-wq/greek-tv-launcher
+
+AutoName: Greek TV Launcher
