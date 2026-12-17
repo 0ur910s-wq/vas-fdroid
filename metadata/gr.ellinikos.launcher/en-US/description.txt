@@ -1,7 +1,9 @@
-A home screen (launcher) for Android TV / Google TV made for Greece: Greek menu, news and sports news, weather, upcoming TV broadcasts, live scores, a movies/series library from your installed streaming apps only (movies/series filters and app-icon provider filter), and a small radio player with Greek stations, favourites, categories, search and now-playing song title.
+A home screen (launcher) for Android TV / Google TV made for Greece: Greek menu, news and sports news, weather, upcoming sports broadcasts with matches only (live first, no shows), live scores, a movies/series library from your installed streaming apps only (movies/series filters and app-icon provider filter), Greek radio with favourites/categories/search/now-playing song title, Greek podcasts with categories and resume, and live Greek X Spaces with @user/#topic search and no X account.
 
-Gentle dark appearance with themes, large readable clock, discreet clock/VPN overlay over other apps and goal/period/final alerts (optional, needs display-over-other-apps permission). Remote-control navigation.
+New in 7.27: satellite weather for Greece with cloud movement and a satellite screensaver, podcasts newest-episode-first with dates, library with one poster per title, small service logos and title information, correct broadcast weekdays, one line per match and correct sport icons (e.g. water polo).
 
-Keywords: Android TV, launcher, home screen, Greek, television, radio, news, weather, live scores, library, VAs.
+Gentle dark appearance with themes, large readable clock, bottom dock with app logos only, discreet clock/VPN overlay over other apps and goal/period/final alerts (optional, needs display-over-other-apps permission). Remote-control navigation.
+
+Keywords: Android TV, launcher, home screen, Greek, television, radio, podcasts, Spaces, news, weather, live scores, library, VAs.
 
 Unofficial app. Not affiliated with any TV, radio or streaming service; names and logos belong to their owners. Based on the tvOS-Launcher idea (techgenius1), Apache License 2.0.
