@@ -1,6 +1,6 @@
 A home screen (launcher) for Android TV / Google TV made for Greece: Greek menu, news and sports news, weather, upcoming sports broadcasts with matches only (live first, no shows), live scores, a movies/series library from your installed streaming apps only (movies/series filters and app-icon provider filter), Greek radio with favourites/categories/search/now-playing song title, Greek podcasts with categories and resume, and live Greek X Spaces with @user/#topic search and no X account.
 
-New in 7.27: satellite weather for Greece with cloud movement and a satellite screensaver, podcasts newest-episode-first with dates, library with one poster per title, small service logos and title information, correct broadcast weekdays, one line per match and correct sport icons (e.g. water polo).
+New in 7.42: TV Guide add-on by default (free ERT/Digea, Magenta/Nova optional), day/category/provider filters, programme from the now-playing show, details and 2-minute reminders, sports-team choice, seasonal library and what's-new message after updates.
 
 Gentle dark appearance with themes, large readable clock, bottom dock with app logos only, discreet clock/VPN overlay over other apps and goal/period/final alerts (optional, needs display-over-other-apps permission). Remote-control navigation.
 
