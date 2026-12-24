@@ -17,13 +17,14 @@ Description: |-
   Greek podcasts with categories and resume, and live Greek X Spaces
   with @user/#topic search and no X account.
 
-  New in 7.48: small top status icons without letters (green active /
-  red inactive: VPN, internet, Wi-Fi/Ethernet, Bluetooth, USB, update,
-  storage), mixed in Settings; VPN icon only if a VPN app is installed,
-  auto-selected and changeable in Settings; small clock options
-  (24h/12h, seconds, date, size); update check on open and return to
-  home, every 6 hours while open and on device wake, with direct APK
-  download in the app; TV Guide loading fix.
+  New in 7.75: new home with large left and small right panel
+  (broadcasts and radio by default, selectable), clean broadcasts
+  with live score from all broadcasts, TV Guide with only the
+  channels you can watch (ERT/Digea always, Magenta/Nova by
+  provider choice) and word categories (sport, films, news, kids),
+  grouped themes including holiday and team themes, device
+  wallpaper, offline nameday, mobile user guide by QR, anonymous
+  feedback and cumulative what's-new.
 
   Keywords: Android TV, launcher, home screen, Greek, television,
   radio, podcasts, Spaces, news, weather, live scores, library, VAs.
